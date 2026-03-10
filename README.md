@@ -82,5 +82,5 @@ https://gutendex.com/
 
 ## 📌 Autor
 
-Proyecto desarrollado por **AV**
-Como parte del programa **Oracle Next Education (ONE)** en colaboración con **Alura Latam**.
+Proyecto desarrollado por <strong>Arely Hernández</strong>
+
